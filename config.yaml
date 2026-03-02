@@ -1,0 +1,23 @@
+start_year: 1964
+end_year: 2024
+
+countries:
+  - ZMB
+  - ZAF
+  - GHA
+  - USA
+  - GBR
+  - CHN
+
+indicators:
+  NY.GDP.MKTP.CD: GDP_current_USD
+  FP.CPI.TOTL.ZG: Inflation_CPI_annual_pct
+  FR.INR.LEND: Lending_interest_rate_pct
+  SL.UEM.TOTL.ZS: Unemployment_pct
+  PA.NUS.FCRF: Exchange_rate_LCU_per_USD
+  BN.GSR.GNFS.CD: Net_trade_BoP_current_USD
+  CM.MKT.INDX.ZG: SP_global_equity_indices_annual_pct_change
+
+imf_indicators:
+  PCPIPCH: Inflation_WEO_annual_pct
+  NGDP_RPCH: Real_GDP_growth_annual_pct
